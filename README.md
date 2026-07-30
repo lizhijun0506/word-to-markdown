@@ -12,6 +12,14 @@ cp -R word-to-markdown ~/.codex/skills/word-to-markdown
 
 Start a new Codex session after installation.
 
+## Prerequisites
+
+- Python 3.8 or later
+- No third-party Python packages, external services, API keys, Microsoft Word, LibreOffice, or network connection are required
+- Write permission for the directory that will contain the conversion output
+
+The converter works directly with the `.docx` file format (a ZIP-based OOXML package) using only the Python standard library. If you run the bundled converter manually, use `python3` on systems where `python` is unavailable.
+
 ## Use
 
 Ask Codex to convert a Word document, for example:
