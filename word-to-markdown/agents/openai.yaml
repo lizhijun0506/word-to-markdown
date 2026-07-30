@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word to Markdown"
+  short_description: "Convert DOCX files to faithful Markdown folders."
+  default_prompt: "Use $word-to-markdown to convert this Word document to Markdown."
